@@ -1,22 +1,22 @@
 {
   "protocol": 1,
-  "version": "2026-11-17 21:57:10.077444",
-  "date": "2026-11-17 21:57:10.077444",
+  "version": "2026-12-01 15:22:25.495043",
+  "date": "2026-12-01 15:22:25.495043",
   "files": [
     {
       "path": "umaDB.json",
-      "size": 142168,
-      "sha256": "3a6df988e84b5ac610b1b566112e781974d01cf061943edb71e4430e316c02c5"
+      "size": 143290,
+      "sha256": "1d6aaf6f3432b688e948edfee35b7ea1836b7ef5f0d99534d18aa48af4df8039"
     },
     {
       "path": "cardDB.json",
-      "size": 1734462,
-      "sha256": "73f6b84cebf3b65cdab00b6214e9e343747158d332b72dd529725184ab2aa29c"
+      "size": 1759106,
+      "sha256": "3d10f2de3875c5eba91914793d705571087e15c71544cb87aaae42b2d06312cf"
     },
     {
       "path": "text_data_dict.json",
-      "size": 5863495,
-      "sha256": "b6b834c3315020178b62ab5afa73f12c843b18f79f4e2703d30f1bb409d77e54"
+      "size": 5962285,
+      "sha256": "1829d1af2b75cd341679e049731e4619875e06d9f94ea1cfe7717ab755eaf50a"
     }
   ],
   "schema_version": 1

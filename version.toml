@@ -1,18 +1,18 @@
 [ura_data]
 name = "小黑板数据"
-date = "2026-11-16 13:02:44.488189"
-filelist = ["events.br", "events_female.br", "events_male.br", "factor_ids.br", "factor_effects.br", "names.br", "skill_data.br", "skill_planning.br", "skill_upgrade_speciality.br", "talent_skill_sets.br", "succession_relation.br", "wins_saddle.br"]
+date = "2026-12-01 11:25:02"
+filelist = ["events.br", "events_female.br", "events_male.br", "factor_ids.br", "factor_effects.br", "names.br", "skill_data.br", "skill_planning.br", "skill_champion_meeting.br", "skill_course_factor.br", "skill_upgrade_speciality.br", "talent_skill_sets.br", "succession_relation.br", "wins_saddle.br"]
 install_path = "%uraroot%/"
 index = 3
-sha1 = "f4fbac9a491ba0edd22c7391afc026d6edafa5ca"
+sha1 = "8094c75a1e9b97078427634968616d3cbfd5b864"
 
 [ai_data]
 name = "AI数据"
-date = "2026-11-17 21:57:10.077444"
+date = "2026-12-01 15:22:25.495043"
 filelist = ["umaDB.json", "cardDB.json", "text_data_dict.json"]
 install_path = "gamedata"
 index = 2
-sha1 = "b44268fa7254644ada0e47c19650c3acc6062faa"
+sha1 = "71b8c8584084a49b94c5257d1990acdfe204cf2b"
 
 [ura_plugins]
 name = "小黑板插件"

@@ -6,6 +6,7 @@
     "fullName": "[特雷森学园]特别周",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -181,6 +182,7 @@
     "fullName": "[特雷森学园]无声铃鹿",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -356,6 +358,7 @@
     "fullName": "[特雷森学园]东海帝王",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -531,6 +534,7 @@
     "fullName": "[特雷森学园]丸善斯基",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -701,6 +705,7 @@
     "fullName": "[特雷森学园]小栗帽",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -876,6 +881,7 @@
     "fullName": "[特雷森学园]黄金船",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 14,
     "cardValue": [
       {
         "filled": true,
@@ -1051,6 +1057,7 @@
     "fullName": "[特雷森学园]伏特加",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -1226,6 +1233,7 @@
     "fullName": "[特雷森学园]大树快车",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -1401,6 +1409,7 @@
     "fullName": "[特雷森学园]草上飞",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -1576,6 +1585,7 @@
     "fullName": "[特雷森学园]目白麦昆",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -1751,6 +1761,7 @@
     "fullName": "[特雷森学园]神鹰",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -1926,6 +1937,7 @@
     "fullName": "[特雷森学园]好歌剧",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -2101,6 +2113,7 @@
     "fullName": "[特雷森学园]鲁道夫象征",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -2281,6 +2294,7 @@
     "fullName": "[特雷森学园]青云天空",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -2456,6 +2470,7 @@
     "fullName": "[特雷森学园]米浴",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -2631,6 +2646,7 @@
     "fullName": "[特雷森学园]胜利奖券",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -2806,6 +2822,7 @@
     "fullName": "[特雷森学园]黄金城市",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 3,
     "cardValue": [
       {
         "filled": true,
@@ -2981,6 +2998,7 @@
     "fullName": "[特雷森学园]樱花进王",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -3156,6 +3174,7 @@
     "fullName": "[特雷森学园]超级溪流",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -3326,6 +3345,7 @@
     "fullName": "[特雷森学园]春丽",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -3496,6 +3516,7 @@
     "fullName": "[特雷森学园]骏川手纲",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -3676,6 +3697,7 @@
     "fullName": "[特雷森学园]桐生院葵",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -3856,6 +3878,7 @@
     "fullName": "[特雷森学园]大和赤骥",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -4036,6 +4059,7 @@
     "fullName": "[特雷森学园]菱亚马逊",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -4211,6 +4235,7 @@
     "fullName": "[特雷森学园]气槽",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -4391,6 +4416,7 @@
     "fullName": "[特雷森学园]爱丽数码",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -4571,6 +4597,7 @@
     "fullName": "[特雷森学园]玉藻十字",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -4751,6 +4778,7 @@
     "fullName": "[特雷森学园]美妙姿势",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -4926,6 +4954,7 @@
     "fullName": "[特雷森学园]琵琶晨光",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -5106,6 +5135,7 @@
     "fullName": "[特雷森学园]摩耶重炮",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -5276,6 +5306,7 @@
     "fullName": "[特雷森学园]曼城茶座",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -5451,6 +5482,7 @@
     "fullName": "[特雷森学园]美浦波旁",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -5626,6 +5658,7 @@
     "fullName": "[特雷森学园]目白赖恩",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -5801,6 +5834,7 @@
     "fullName": "[特雷森学园]雪之美人",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -5976,6 +6010,7 @@
     "fullName": "[特雷森学园]艾尼斯风神",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -6156,6 +6191,7 @@
     "fullName": "[特雷森学园]爱丽速子",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -6336,6 +6372,7 @@
     "fullName": "[特雷森学园]空中神宫",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 3,
     "cardValue": [
       {
         "filled": true,
@@ -6516,6 +6553,7 @@
     "fullName": "[特雷森学园]荣进闪耀",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -6691,6 +6729,7 @@
     "fullName": "[特雷森学园]醒目飞鹰",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -6866,6 +6905,7 @@
     "fullName": "[特雷森学园]成田大进",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -7046,6 +7086,7 @@
     "fullName": "[特雷森学园]西野花",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -7226,6 +7267,7 @@
     "fullName": "[特雷森学园]微光飞驹",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -7396,6 +7438,7 @@
     "fullName": "[特雷森学园]美丽周日",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -7576,6 +7619,7 @@
     "fullName": "[特雷森学园]待兼福来",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -7756,6 +7800,7 @@
     "fullName": "[特雷森学园]名将怒涛",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -7926,6 +7971,7 @@
     "fullName": "[特雷森学园]目白多伯",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -8111,6 +8157,7 @@
     "fullName": "[特雷森学园]优秀素质",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -8286,6 +8333,7 @@
     "fullName": "[特雷森学园]圣王光环",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -8461,6 +8509,7 @@
     "fullName": "[特雷森学园]富士奇石",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -8641,6 +8690,7 @@
     "fullName": "[特雷森学园]东商变革",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -8816,6 +8866,7 @@
     "fullName": "[特雷森学园]双涡轮",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -8991,6 +9042,7 @@
     "fullName": "[特雷森学园]大拓太阳神",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -9166,6 +9218,7 @@
     "fullName": "[特雷森学园]生野狄杜斯",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -9336,6 +9389,7 @@
     "fullName": "[特雷森学园]目白善信",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -9511,6 +9565,7 @@
     "fullName": "[特雷森学园]北部玄驹",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -9691,6 +9746,7 @@
     "fullName": "[特雷森学园]里见光钻",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -9866,6 +9922,7 @@
     "fullName": "[特雷森学园]待兼诗歌剧",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -10036,6 +10093,7 @@
     "fullName": "[特雷森学园]八重无敌",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -10211,6 +10269,7 @@
     "fullName": "[特雷森学园]荒漠英雄",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -10386,6 +10445,7 @@
     "fullName": "[特雷森学园]㭴本理子",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -10571,6 +10631,7 @@
     "fullName": "[特雷森学园]采珠",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -10746,6 +10807,7 @@
     "fullName": "[特雷森学园]樱花千代王",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -10921,6 +10983,7 @@
     "fullName": "[特雷森学园]川上公主",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -11091,6 +11154,7 @@
     "fullName": "[特雷森学园]菱曙",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -11266,6 +11330,7 @@
     "fullName": "[特雷森学园]青竹回忆",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -11436,6 +11501,7 @@
     "fullName": "[特雷森学园]新光风",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -11606,6 +11672,7 @@
     "fullName": "[特雷森学园]中山庆典",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -11781,6 +11848,7 @@
     "fullName": "[特雷森学园]稻荷一",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -11951,6 +12019,7 @@
     "fullName": "[特雷森学园]目白阿尔丹",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -12131,6 +12200,7 @@
     "fullName": "[特雷森学园]东瀛佐敦",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -12301,6 +12371,7 @@
     "fullName": "[特雷森学园]天狼星象征",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -12471,6 +12542,7 @@
     "fullName": "[特雷森学园]成田白仁",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -12646,6 +12718,7 @@
     "fullName": "[特雷森学园]真机伶",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -12826,6 +12899,7 @@
     "fullName": "[笹针师]安心泽刺刺美",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -12991,6 +13065,7 @@
     "fullName": "[特雷森学园]爱慕织姬",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -13166,6 +13241,7 @@
     "fullName": "[特雷森学园]目白光明",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -13336,6 +13412,7 @@
     "fullName": "[特雷森学园]成田路",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -13506,6 +13583,7 @@
     "fullName": "[特雷森学园]千明代表",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -13686,6 +13764,7 @@
     "fullName": "[特雷森学园]第一红宝石",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -13856,6 +13935,7 @@
     "fullName": "[特雷森学园]凯斯奇迹",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -14021,6 +14101,7 @@
     "fullName": "[特雷森学园]鹤丸刚志",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -14196,6 +14277,7 @@
     "fullName": "[特雷森学园]吉兆",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -14376,6 +14458,7 @@
     "fullName": "[活动制作人]轻柔致意",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -14561,6 +14644,7 @@
     "fullName": "[特雷森学园]谷野美酒",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -14731,6 +14815,7 @@
     "fullName": "[特雷森学园]樱花桂冠",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -14906,6 +14991,7 @@
     "fullName": "[特雷森学园]也文摄辉",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -15086,6 +15172,7 @@
     "fullName": "[特雷森学园]真弓快车",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -15261,6 +15348,7 @@
     "fullName": "[特雷森学园]目白高峰",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -15436,6 +15524,7 @@
     "fullName": "[特雷森学园]森林宝穴",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -15611,6 +15700,7 @@
     "fullName": "[特雷森学园]北港火山",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -15786,6 +15876,7 @@
     "fullName": "[特雷森学园]葛城王牌",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -15961,6 +16052,7 @@
     "fullName": "[特雷森学园]小林历奇",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -16131,6 +16223,7 @@
     "fullName": "[特雷森学园]奇锐骏",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -16311,6 +16404,7 @@
     "fullName": "[URA职员]佐岳五月",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -16491,6 +16585,7 @@
     "fullName": "[特雷森学园]跳舞城",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -16666,6 +16761,7 @@
     "fullName": "[特雷森学园]爱如往昔",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -16846,6 +16942,7 @@
     "fullName": "[特雷森学园]极峰",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -17021,6 +17118,7 @@
     "fullName": "[特雷森学园]万籁争鸣",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -17201,6 +17299,7 @@
     "fullName": "[特雷森学园]强击",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -17381,6 +17480,7 @@
     "fullName": "[特雷森学园]莱斯莱斯",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -17556,6 +17656,7 @@
     "fullName": "[特雷森学园]大鸣大放",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -17736,6 +17837,7 @@
     "fullName": "[特雷森学园]北方飞翔",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -17916,6 +18018,7 @@
     "fullName": "[特雷森学园]黄金巨匠",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -18096,6 +18199,7 @@
     "fullName": "[制作人]都留岐凉花",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -18281,6 +18385,7 @@
     "fullName": "[特雷森学园]高尚骏逸",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -18466,6 +18571,7 @@
     "fullName": "[特雷森学园]新宇宙",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -18646,6 +18752,7 @@
     "fullName": "[特雷森学园]菱钻奇宝",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -18826,6 +18933,7 @@
     "fullName": "[特雷森学园]烈焰快驹",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -19006,6 +19114,7 @@
     "fullName": "[特雷森学园]秋川理事长",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -19196,6 +19305,7 @@
     "fullName": "[特雷森学园]希望之城",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -19371,6 +19481,7 @@
     "fullName": "[特雷森学园]吹波糖",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -19546,6 +19657,7 @@
     "fullName": "[特雷森学园]贵妇人",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -19721,6 +19833,7 @@
     "fullName": "[特雷森学园]莱茵力量",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -19906,6 +20019,7 @@
     "fullName": "[特雷森学园]西沙里奥",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -20086,6 +20200,7 @@
     "fullName": "[特雷森学园]防爆装束",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -20266,6 +20381,7 @@
     "fullName": "[特雷森学园]莫名其妙",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -20441,6 +20557,7 @@
     "fullName": "[特雷森学园]迷人景致",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -20616,6 +20733,7 @@
     "fullName": "[特雷森学园]梦之旅",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -20791,6 +20909,7 @@
     "fullName": "[特雷森学园]谋勇兼备",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -20976,6 +21095,7 @@
     "fullName": "[特雷森学园]勇敢之心",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -21151,6 +21271,7 @@
     "fullName": "[特雷森学园]杏目",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -21331,6 +21452,7 @@
     "fullName": "[特雷森学园]旺紫丁",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -21511,6 +21633,7 @@
     "fullName": "[特雷森学园]放声欢呼",
     "rarity": 1,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -21686,6 +21809,7 @@
     "fullName": "[特雷森学园]创升",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -21866,6 +21990,7 @@
     "fullName": "[特雷森学园]机伶金花",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -22041,6 +22166,7 @@
     "fullName": "[特雷森学园]空中救世主",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -22221,6 +22347,7 @@
     "fullName": "[无人岛项目负责人]塔可布莱恩",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -22406,6 +22533,7 @@
     "fullName": "[特雷森学院]房一潘多拉",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -22586,6 +22714,7 @@
     "fullName": "[特雷森学园]凯旋芭蕾",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -22761,6 +22890,7 @@
     "fullName": "[特雷森学园]黄金旅程",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -22941,6 +23071,7 @@
     "fullName": "[特雷森学园]爱慕律动",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -23116,6 +23247,7 @@
     "fullName": "[特雷森学园]创世驹",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -23296,6 +23428,7 @@
     "fullName": "[特雷森学园]金镇之光",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -23471,6 +23604,7 @@
     "fullName": "[特雷森学园]多旺达",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -23651,6 +23785,7 @@
     "fullName": "[特雷森学园]樱花千岁王",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -23836,6 +23971,7 @@
     "fullName": "[汤驹旅馆老板娘]保科健子",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -24016,6 +24152,7 @@
     "fullName": "[特雷森学园]超常骏骥",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -24196,6 +24333,7 @@
     "fullName": "[特雷森学园]青春永驻",
     "rarity": 1,
     "cardType": 4,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -24381,6 +24519,7 @@
     "fullName": "[『DREAMS』负责人]夺金旅途",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -24566,6 +24705,7 @@
     "fullName": "[特雷森学园]红色梦想",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -24741,6 +24881,7 @@
     "fullName": "[特雷森学园]比萨胜驹",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -24916,6 +25057,7 @@
     "fullName": "[特雷森学园]洛林军歌",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -25091,6 +25233,7 @@
     "fullName": "[特雷森学园]神业",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -25266,6 +25409,7 @@
     "fullName": "[特雷森学园]乐透心",
     "rarity": 1,
     "cardType": 0,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -25441,6 +25585,7 @@
     "fullName": "[特雷森学园]统治地位",
     "rarity": 1,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -25616,6 +25761,7 @@
     "fullName": "[特雷森学园]大森逊",
     "rarity": 1,
     "cardType": 3,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -25791,6 +25937,7 @@
     "fullName": "[巫女]吾妻",
     "rarity": 1,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -25974,6 +26121,182 @@
       }
     ]
   },
+  "10150": {
+    "cardId": 10150,
+    "charaId": 1095,
+    "cardName": "[速]信念",
+    "fullName": "[特雷森学园]信念",
+    "rarity": 1,
+    "cardType": 0,
+    "skillCount": 8,
+    "cardValue": [
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "hintLevel": 0,
+        "youQing": 10,
+        "xunLian": 5,
+        "initialJiBan": 15,
+        "saiHou": 1,
+        "deYiLv": 20
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "hintLevel": 0,
+        "youQing": 11,
+        "xunLian": 6,
+        "initialJiBan": 16,
+        "saiHou": 1,
+        "deYiLv": 25
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "hintLevel": 0,
+        "youQing": 13,
+        "xunLian": 7,
+        "initialJiBan": 18,
+        "saiHou": 1,
+        "deYiLv": 30
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "hintLevel": 0,
+        "youQing": 15,
+        "xunLian": 8,
+        "initialJiBan": 20,
+        "saiHou": 1,
+        "deYiLv": 35
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "hintLevel": 0,
+        "youQing": 15,
+        "xunLian": 10,
+        "initialJiBan": 20,
+        "saiHou": 5,
+        "deYiLv": 35
+      }
+    ]
+  },
   "20001": {
     "cardId": 20001,
     "charaId": 1005,
@@ -25981,6 +26304,7 @@
     "fullName": "[哎呀呀，欢迎回来]富士奇石",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -26168,6 +26492,7 @@
     "fullName": "[努力是不会背叛的！]大和赤骥",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -26355,6 +26680,7 @@
     "fullName": "[立于TOP之上！]菱亚马逊",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -26532,6 +26858,7 @@
     "fullName": "[副会长的一刺]气槽",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -26719,6 +27046,7 @@
     "fullName": "[数码充电中+]爱丽数码",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -26901,6 +27229,7 @@
     "fullName": "[验证，开始]琵琶晨光",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -27088,6 +27417,7 @@
     "fullName": "[可爱+可爱等于～？]摩耶重炮",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -27265,6 +27595,7 @@
     "fullName": "[雨的独奏，我的独创]曼城茶座",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -27452,6 +27783,7 @@
     "fullName": "[坚持锻炼到底]美浦波旁",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -27629,6 +27961,7 @@
     "fullName": "[锻炼，回应！]目白赖恩",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -27811,6 +28144,7 @@
     "fullName": "[城市女孩入门♯]雪之美人",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -27993,6 +28327,7 @@
     "fullName": "[关于生物A的实验研究]爱丽速子",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -28180,6 +28515,7 @@
     "fullName": "[05:00・准时遵守]荣进闪耀",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -28367,6 +28703,7 @@
     "fullName": "[起伏的心情]成田大进",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -28554,6 +28891,7 @@
     "fullName": "[Marvelous☆大作战]美丽周日",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -28741,6 +29079,7 @@
     "fullName": "[运气的去向]待兼福来",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -28928,6 +29267,7 @@
     "fullName": "[与幸福背对背]名将怒涛",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -29105,6 +29445,7 @@
     "fullName": "[不要在意视线]目白多伯",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -29292,6 +29633,7 @@
     "fullName": "[……只是水滴而已]优秀素质",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -29474,6 +29816,7 @@
     "fullName": "[一流计划]圣王光环",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -29656,6 +29999,7 @@
     "fullName": "[共走同一条路！]桐生院葵",
     "rarity": 2,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -29838,6 +30182,7 @@
     "fullName": "[这就是咱那儿的乌贼烧！]玉藻十字",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -30015,6 +30360,7 @@
     "fullName": "[见习魔女和漫漫长夜]东商变革",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -30197,6 +30543,7 @@
     "fullName": "[派对咖・派对夜！]大拓太阳神",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -30379,6 +30726,7 @@
     "fullName": "[准备运动不可懈怠]生野狄杜斯",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -30556,6 +30904,7 @@
     "fullName": "[纯～纯～纯～真]优秀素质",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -30738,6 +31087,7 @@
     "fullName": "[献给亲爱的你]西野花",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -30920,6 +31270,7 @@
     "fullName": "[这里有，推荐的书！]荒漠英雄",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -31102,6 +31453,7 @@
     "fullName": "[世界之珍珠，其名为]采珠",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -31284,6 +31636,7 @@
     "fullName": "[致努力的你！]艾尼斯风神",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -31471,6 +31824,7 @@
     "fullName": "[///WARNING GATE///]新光风",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -31653,6 +32007,7 @@
     "fullName": "[泥泞一笑，勇往直前]稻荷一",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -31830,6 +32185,7 @@
     "fullName": "[尘土满身的Compañero]神鹰",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -32012,6 +32368,7 @@
     "fullName": "[呼啸于那颗心]目白阿尔丹",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -32199,6 +32556,7 @@
     "fullName": "[nail on Turf]东瀛佐敦",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -32381,6 +32739,7 @@
     "fullName": "[会得救的哦♪]目白善信",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -32558,6 +32917,7 @@
     "fullName": "[GRMA拉面♪]美妙姿势",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -32740,6 +33100,7 @@
     "fullName": "[毫不动摇的一等星]天狼星象征",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -32922,6 +33283,7 @@
     "fullName": "[吵死人的监督者]伏特加",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -33109,6 +33471,7 @@
     "fullName": "[心跳加速的降温]目白赖恩",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 3,
     "cardValue": [
       {
         "filled": true,
@@ -33286,6 +33649,7 @@
     "fullName": "[以一等星为目标]爱慕织姬",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -33463,6 +33827,7 @@
     "fullName": "[响彻吧！模范的问候！]樱花进王",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -33640,6 +34005,7 @@
     "fullName": "[一天结束的时候]特别周",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -33817,6 +34183,7 @@
     "fullName": "[怦然心动的记忆♪]真机伶",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -33999,6 +34366,7 @@
     "fullName": "[勉勉强强！？UMA♡DOL]醒目飞鹰",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -34176,6 +34544,7 @@
     "fullName": "[野丫头魔女，修行中。]东商变革",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -34358,6 +34727,7 @@
     "fullName": "[Step! Smile! Wink!]东海帝王",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -34535,6 +34905,7 @@
     "fullName": "[我爱干饭]小栗帽",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -34717,6 +35088,7 @@
     "fullName": "[以金色为目标]黄金城市",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -34894,6 +35266,7 @@
     "fullName": "[慢慢悠悠，顺其自然]青云天空",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -35086,6 +35459,7 @@
     "fullName": "[The 3rd MIRACLE]凯斯奇迹",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -35258,6 +35632,7 @@
     "fullName": "[『加油加油，刚志！』]鹤丸刚志",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -35435,6 +35810,7 @@
     "fullName": "[等一下，班长！]成田路",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -35617,6 +35993,7 @@
     "fullName": "[伟大的摄影]好歌剧",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -35789,6 +36166,7 @@
     "fullName": "[这段音频，还需附言吗？]真弓快车",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -35966,6 +36344,7 @@
     "fullName": "[Dead・End【此路不通】]森林宝穴",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -36148,6 +36527,7 @@
     "fullName": "[飘柔、清爽]目白多伯",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -36335,6 +36715,7 @@
     "fullName": "[放学后，你展露笑颜]鲁道夫象征",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -36517,6 +36898,7 @@
     "fullName": "[呜呼美哉！此味只应天上有]爱丽速子",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -36694,6 +37076,7 @@
     "fullName": "[请用甜～甜的泳圈]菱曙",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -36876,6 +37259,7 @@
     "fullName": "[小金船印拿手料理]黄金船",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 24,
     "cardValue": [
       {
         "filled": true,
@@ -37058,6 +37442,7 @@
     "fullName": "[美眉！兜风♪]丸善斯基",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -37240,6 +37625,7 @@
     "fullName": "[从暮雨的那边望去]无声铃鹿",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -37427,6 +37813,7 @@
     "fullName": "[幸运之神会早起]小林历奇",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -37609,6 +37996,7 @@
     "fullName": "[品尝佳茗唇齿留芳]草上飞",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -37791,6 +38179,7 @@
     "fullName": "[助人大将与小魔女]北部玄驹",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -37978,6 +38367,7 @@
     "fullName": "[撒娇鬼Night]大树快车",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -38165,6 +38555,7 @@
     "fullName": "[最珍贵的奖牌]优秀素质",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -38347,6 +38738,7 @@
     "fullName": "[恶灵退散！？]待兼诗歌剧",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -38529,6 +38921,7 @@
     "fullName": "[做大姐好难？]极峰",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -38706,6 +39099,7 @@
     "fullName": "[『最强』可以做到！]莱斯莱斯",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -38883,6 +39277,7 @@
     "fullName": "[擦亮加拉尔号角吧]谷野美酒",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -39070,6 +39465,7 @@
     "fullName": "[Time flies]东瀛佐敦",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -39257,6 +39653,7 @@
     "fullName": "[理应守护的纯真双眼]八重无敌",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -39434,6 +39831,7 @@
     "fullName": "[Cheers!]跳舞城",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -39621,6 +40019,7 @@
     "fullName": "[路旁反馈]空中神宫",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -39798,6 +40197,7 @@
     "fullName": "[涂涂塑形！]烈焰快驹",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -39985,6 +40385,7 @@
     "fullName": "[护身符之力带来福德圆满！]待兼福来",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -40167,6 +40568,7 @@
     "fullName": "[为大家带来Good Marvelous☆]美丽周日",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -40354,6 +40756,7 @@
     "fullName": "[你的花衣]樱花桂冠",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -40541,6 +40944,7 @@
     "fullName": "[高定服装，就拜托你了！]北方飞翔",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -40728,6 +41132,7 @@
     "fullName": "[先阵Splash！]吹波糖",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -40915,6 +41320,7 @@
     "fullName": "[月下丽人]目白高峰",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -41097,6 +41503,7 @@
     "fullName": "[喜悦绽放之时]旺紫丁",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -41289,6 +41696,7 @@
     "fullName": "[甜瓜的呢喃]目白麦昆",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -41471,6 +41879,7 @@
     "fullName": "[『幸福的蓝玫瑰』]米浴",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -41653,6 +42062,7 @@
     "fullName": "[Daring Music]勇敢之心",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -41840,6 +42250,7 @@
     "fullName": "[一朵一朵，将喜悦束起]机伶金花",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -42027,6 +42438,7 @@
     "fullName": "[我们的公主作风]川上公主",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -42209,6 +42621,7 @@
     "fullName": "[相当帅气的英雄喵]微光飞驹",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -42401,6 +42814,7 @@
     "fullName": "[煎熬寂静]樱花千岁王",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -42588,6 +43002,7 @@
     "fullName": "[继续向着故乡，奋斗之路！]北港火山",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -42775,6 +43190,7 @@
     "fullName": "[献给你的温暖]目白多伯",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -42957,6 +43373,7 @@
     "fullName": "[我们的灵感笔记]里见光钻",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -43144,6 +43561,7 @@
     "fullName": "[Fervent Yearning]红色梦想",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -43326,6 +43744,7 @@
     "fullName": "[Sushi-Go-Round!]大树快车",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -43513,6 +43932,7 @@
     "fullName": "[请享用温暖的一盘♪]超级溪流",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -43690,6 +44110,7 @@
     "fullName": "[高耸的背影]菱亚马逊",
     "rarity": 2,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -43877,6 +44298,7 @@
     "fullName": "[将身心交托于夕阳]目白阿尔丹",
     "rarity": 2,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -44059,6 +44481,7 @@
     "fullName": "[瞬光]金镇之光",
     "rarity": 2,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -44236,6 +44659,7 @@
     "fullName": "[清澈、柔和之夜]荒漠英雄",
     "rarity": 2,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -44418,6 +44842,7 @@
     "fullName": "[黄昏追忆]黄金旅程",
     "rarity": 2,
     "cardType": 2,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -44600,6 +45025,7 @@
     "fullName": "[在日本第一的舞台]特别周",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -44782,6 +45208,7 @@
     "fullName": "[闪耀的景色，在那前方]无声铃鹿",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -44959,6 +45386,7 @@
     "fullName": "[梦想就是要展示的！]东海帝王",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -45141,6 +45569,7 @@
     "fullName": "[不沉舰的进击]黄金船",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 14,
     "cardValue": [
       {
         "filled": true,
@@ -45318,6 +45747,7 @@
     "fullName": "[伏特加・之・道]伏特加",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -45500,6 +45930,7 @@
     "fullName": "[千紫万红中一凛]草上飞",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -45677,6 +46108,7 @@
     "fullName": "[热情卫冕者！]神鹰",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -45859,6 +46291,7 @@
     "fullName": "[期望已久的大谋略]青云天空",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -46041,6 +46474,7 @@
     "fullName": "[撕裂天空的闪电娘！]玉藻十字",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -46223,6 +46657,7 @@
     "fullName": "[连指尖都饱含感激]美妙姿势",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -46410,6 +46845,7 @@
     "fullName": "[起飞吧，闪耀吧]艾尼斯风神",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -46597,6 +47033,7 @@
     "fullName": "[B・N・Winner!!]胜利奖券",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -46779,6 +47216,7 @@
     "fullName": "[到7厘米的前方去]空中神宫",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 3,
     "cardValue": [
       {
         "filled": true,
@@ -46961,6 +47399,7 @@
     "fullName": "[Run(my)way]黄金城市",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 3,
     "cardValue": [
       {
         "filled": true,
@@ -47143,6 +47582,7 @@
     "fullName": "[快点！好吃！快点！]樱花进王",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -47325,6 +47765,7 @@
     "fullName": "[一粒的安宁]超级溪流",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -47502,6 +47943,7 @@
     "fullName": "[这就是我的赛马娘偶像道☆]醒目飞鹰",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -47684,6 +48126,7 @@
     "fullName": "[即使还是很小的花蕾]西野花",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -47866,6 +48309,7 @@
     "fullName": "[乌拉拉～样的休息日]春丽",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -48043,6 +48487,7 @@
     "fullName": "[必杀！W胡萝卜拳！]微光飞驹",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -48220,6 +48665,7 @@
     "fullName": "[欢迎来到，特雷森学园！]骏川手纲",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -48402,6 +48848,7 @@
     "fullName": "[作为『王牌』]目白麦昆",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -48584,6 +49031,7 @@
     "fullName": "[『幸福』飞舞之时] 米浴",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -48766,6 +49214,7 @@
     "fullName": "[『要得到爱哟』]小栗帽",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -48948,6 +49397,7 @@
     "fullName": "[晚霞是令人向往的颜色]特别周",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -49130,6 +49580,7 @@
     "fullName": "[涡轮发动机全开宣言！]双涡轮",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -49317,6 +49768,7 @@
     "fullName": "[和傻瓜一起笑]目白善信",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -49504,6 +49956,7 @@
     "fullName": "[在热量逼近的推动下]北部玄驹",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -49691,6 +50144,7 @@
     "fullName": "[越过那个背影]里见光钻",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -49873,6 +50327,7 @@
     "fullName": "[Just keep going.]待兼诗歌剧",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -50050,6 +50505,7 @@
     "fullName": "[老家直送声援！]雪之美人",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -50242,6 +50698,7 @@
     "fullName": "[按捺着燃烧之物]八重无敌",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -50429,6 +50886,7 @@
     "fullName": "[梦想是会真正实现的！]胜利奖券",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -50611,6 +51069,7 @@
     "fullName": "[幸福就在转角的前方]米浴",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -50793,6 +51252,7 @@
     "fullName": "[彻底管理主义]㭴本理子",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -50980,6 +51440,7 @@
     "fullName": "[绝对皇帝]鲁道夫象征",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -51170,6 +51631,7 @@
     "fullName": "[正是樱花盛开时]樱花千代王",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -51357,6 +51819,7 @@
     "fullName": "[作为新娘！！]川上公主",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -51534,6 +51997,7 @@
     "fullName": "[请咬第一口！]菱曙",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -51716,6 +52180,7 @@
     "fullName": "[思念，祈愿]目白多伯",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -51903,6 +52368,7 @@
     "fullName": "[Head-on fight！]青竹回忆",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -52080,6 +52546,7 @@
     "fullName": "[43、8、1]中山庆典",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -52262,6 +52729,7 @@
     "fullName": "[Two Pieces]成田白仁",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -52439,6 +52907,7 @@
     "fullName": "[冰冷的独占？]东商变革",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -52611,6 +53080,7 @@
     "fullName": "[全力！Tantrum！]胜利奖券",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -52788,6 +53258,7 @@
     "fullName": "[TRIFLE☆VACATION]大和赤骥",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -52965,6 +53436,7 @@
     "fullName": "[爽快！Winning Shot！]目白赖恩",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -53147,6 +53619,7 @@
     "fullName": "[from the GROUND UP]轻柔致意",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -53342,6 +53815,7 @@
     "fullName": "[Hands up, crook!]大树快车",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -53532,6 +54006,7 @@
     "fullName": "[直至愿望实现不曾拭去]优秀素质",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -53719,6 +54194,7 @@
     "fullName": "[明天全国都会是红色吧♪]青云天空",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -53901,6 +54377,7 @@
     "fullName": "[今宵，起舞于圆舞曲吧]圣王光环",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -54078,6 +54555,7 @@
     "fullName": "[马王传说・成为最强者]黄金船",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 14,
     "cardValue": [
       {
         "filled": true,
@@ -54255,6 +54733,7 @@
     "fullName": "[两道崇高之光]东海帝王",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -54432,6 +54911,7 @@
     "fullName": "[祝福即为赋格]美浦波旁",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -54609,6 +55089,7 @@
     "fullName": "[汇集吧，星群]双涡轮",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -54791,6 +55272,7 @@
     "fullName": "[共鸣的旋律]琵琶晨光",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -54978,6 +55460,7 @@
     "fullName": "[WINNING DREAM]无声铃鹿",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -55160,6 +55643,7 @@
     "fullName": "[心和脚边同样温暖]生野狄杜斯",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -55342,6 +55826,7 @@
     "fullName": "[上吧万圣之夜！]玉藻十字",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -55519,6 +56004,7 @@
     "fullName": "[被授予魔力的英雄]荒漠英雄",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -55701,6 +56187,7 @@
     "fullName": "[幽灵小姐与万圣魔法]美浦波旁",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -55888,6 +56375,7 @@
     "fullName": "[尊尚亲爱]聚集于宝座的人们",
     "rarity": 3,
     "cardType": 6,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -56083,6 +56571,7 @@
     "fullName": "[可爱的你，华丽的你]真机伶",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -56270,6 +56759,7 @@
     "fullName": "[嗤笑于天的箭矢]成田白仁",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -56457,6 +56947,7 @@
     "fullName": "[照亮初更的奉纳舞]雪之美人",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -56634,6 +57125,7 @@
     "fullName": "[跳起来・燥起来・FES起来！]大拓太阳神",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -56821,6 +57313,7 @@
     "fullName": "[编队：PARTY]摩耶重炮",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -57008,6 +57501,7 @@
     "fullName": "[固执的圣诞集市]成田大进",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -57190,6 +57684,7 @@
     "fullName": "[雪花水晶之日]美丽周日",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -57357,6 +57852,7 @@
     "fullName": "[独奏・螺旋追走曲]曼城茶座",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -57534,6 +58030,7 @@
     "fullName": "[追寻未曾见过的风景]无声铃鹿",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -57721,6 +58218,7 @@
     "fullName": "[夜将拂晓，天见瑞星]爱慕织姬",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -57903,6 +58401,7 @@
     "fullName": "[相逢就会幸福♪]待兼福来",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -58090,6 +58589,7 @@
     "fullName": "[想飞奔出去的心情]名将怒涛",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -58267,6 +58767,7 @@
     "fullName": "[要来扎一针吗？]安心泽刺刺美",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -58439,6 +58940,7 @@
     "fullName": "[被编织下去的思念]团队＜天狼星＞",
     "rarity": 3,
     "cardType": 6,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -58634,6 +59136,7 @@
     "fullName": "[在小小的杯蛋糕中盛满思念]西野花",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -58824,6 +59327,7 @@
     "fullName": "[爆速！最速！花之风暴！]樱花进王",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -59009,6 +59513,7 @@
     "fullName": "[In my way]东瀛佐敦",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -59186,6 +59691,7 @@
     "fullName": "[在那里“存在”的幸福]爱丽数码",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -59376,6 +59882,7 @@
     "fullName": "[桃色音爆]成田路",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -59561,6 +60068,7 @@
     "fullName": "[Little・By・Little]目白光明",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -59741,6 +60249,7 @@
     "fullName": "[SPECIAL DREAMERS!!]里见光钻",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -59931,6 +60440,7 @@
     "fullName": "[世界上更多的☆Marvelous]美丽周日",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -60116,6 +60626,7 @@
     "fullName": "[Enchaînement]鲁道夫象征",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -60306,6 +60817,7 @@
     "fullName": "[Escorte étoile]天狼星象征",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -60501,6 +61013,7 @@
     "fullName": "[mag!c number]空中神宫",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -60691,6 +61204,7 @@
     "fullName": "[Outfit as No.1]大和赤骥",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -60871,6 +61385,7 @@
     "fullName": "[传达吧，这份思念！]青竹回忆",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -61056,6 +61571,7 @@
     "fullName": "[那声喝彩改变了世界]采珠",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -61241,6 +61757,7 @@
     "fullName": "[加油加油☆公主！]川上公主",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -61418,6 +61935,7 @@
     "fullName": "[Dear Mr. C.B.]千明代表",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -61618,6 +62136,7 @@
     "fullName": "[乌拉拉之歌・Passion♪]春丽",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -61800,6 +62319,7 @@
     "fullName": "[珍爱之至契若金兰]生野狄杜斯",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -61985,6 +62505,7 @@
     "fullName": "[憧憬的景色]米浴",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -62175,6 +62696,7 @@
     "fullName": "[Q≠0]爱丽速子",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -62360,6 +62882,7 @@
     "fullName": "[闪亮 × ∞]神鹰",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -62545,6 +63068,7 @@
     "fullName": "[诗歌剧☆大冒险]待兼诗歌剧",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -62730,6 +63254,7 @@
     "fullName": "[『蔷薇辉石与梦之石』]荒漠英雄",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -62915,6 +63440,7 @@
     "fullName": "[我们一起，去抓住梦想吧！]特别周",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -63102,6 +63628,7 @@
     "fullName": "[奔向理想的熏风]气槽",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -63287,6 +63814,7 @@
     "fullName": "[感伤预警♪]丸善斯基",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -63477,6 +64005,7 @@
     "fullName": "[委身于骰子]中山庆典",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -63672,6 +64201,7 @@
     "fullName": "[有超赞心情的话心灵就能盛开]樱花千代王",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -63847,6 +64377,7 @@
     "fullName": "[It's on the house.]曼城茶座",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -64037,6 +64568,7 @@
     "fullName": "[Teio・O・O！！！]东海帝王",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -64227,6 +64759,7 @@
     "fullName": "[TT Ignition!]双涡轮",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -64407,6 +64940,7 @@
     "fullName": "[Uchronia・Architect]琵琶晨光",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -64592,6 +65126,7 @@
     "fullName": "[啊，华丽一族]第一红宝石",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -64772,6 +65307,7 @@
     "fullName": "[月下的小恶魔♪]目白善信",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -64952,6 +65488,7 @@
     "fullName": "[日下的小天使♪]大拓太阳神",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -65137,6 +65674,7 @@
     "fullName": "[出击！恐怖的魔王军]新光风",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -65317,6 +65855,7 @@
     "fullName": "[A Win Foreshadowed]吉兆",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -65512,6 +66051,7 @@
     "fullName": "[舞于夜风的祈愿之花]目白阿尔丹",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -65697,6 +66237,7 @@
     "fullName": "[燃至苍穹的祈福之火]八重无敌",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -65882,6 +66423,7 @@
     "fullName": "[U & Me]美浦波旁",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -66062,6 +66604,7 @@
     "fullName": "[Danke schön]荣进闪耀",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -66247,6 +66790,7 @@
     "fullName": "[GLAD TIDINGS]成田白仁",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -66432,6 +66976,7 @@
     "fullName": "[Are you merry?]气槽",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -66627,6 +67172,7 @@
     "fullName": "[从这里开始Don't stop!]樱花桂冠",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -66812,6 +67358,7 @@
     "fullName": "[迎着无人知晓的风]也文摄辉",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -67002,6 +67549,7 @@
     "fullName": "[击羽祈福画墨驱魔]特别周",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -67192,6 +67740,7 @@
     "fullName": "[任性的美丽]东商变革",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -67379,6 +67928,7 @@
     "fullName": "[江水东逝冬夏青青]草上飞",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -67564,6 +68114,7 @@
     "fullName": "[To you]凯斯奇迹",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -67754,6 +68305,7 @@
     "fullName": "[Marvelous☆巧克力SHOW]美丽周日",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -67944,6 +68496,7 @@
     "fullName": "[变身！侍应生形态！]微光飞驹",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -68129,6 +68682,7 @@
     "fullName": "[黑巧微笑]菱曙",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -68319,6 +68873,7 @@
     "fullName": "[灿烂]目白高峰",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -68509,6 +69064,7 @@
     "fullName": "[揭竿而起，让灯火熊熊燃烧]葛城王牌",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -68699,6 +69255,7 @@
     "fullName": "[Unyielding resolve]吉兆",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -68884,6 +69441,7 @@
     "fullName": "[向着永无止境的荣光]作为先祖的引导者们",
     "rarity": 3,
     "cardType": 6,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -69074,6 +69632,7 @@
     "fullName": "[此刻不要闭上双眼]优秀素质",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -69264,6 +69823,7 @@
     "fullName": "[心，随晚风远行]目白麦昆",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -69449,6 +70009,7 @@
     "fullName": "[比翼华尔兹]东海帝王",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -69629,6 +70190,7 @@
     "fullName": "[Mission『心灵的营养补给』]美浦波旁",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -69819,6 +70381,7 @@
     "fullName": "[刻下，樱花烂漫]樱花桂冠",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -70014,6 +70577,7 @@
     "fullName": "[终能见证的景色]生野狄杜斯",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -70199,6 +70763,7 @@
     "fullName": "[Welcome to Umayuru]谷野美酒",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -70384,6 +70949,7 @@
     "fullName": "[疾驰啊、疾驰啊、疾驰啊！！]小栗帽",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -70579,6 +71145,7 @@
     "fullName": "[The frontier]森林宝穴",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -70769,6 +71336,7 @@
     "fullName": "[Something Blue]大和赤骥",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -70954,6 +71522,7 @@
     "fullName": "[Haute Couture・Memory]真弓快车",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -71149,6 +71718,7 @@
     "fullName": "[Heart・Ignition！！]伏特加",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -71339,6 +71909,7 @@
     "fullName": "[Chill chill night*]摩耶重炮",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -71529,6 +72100,7 @@
     "fullName": "[All'alba vincerò!]好歌剧",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -71729,6 +72301,7 @@
     "fullName": "[温柔的月光]黄金城市",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -71924,6 +72497,7 @@
     "fullName": "[如海鸥一般]目白善信",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -72114,6 +72688,7 @@
     "fullName": "[#夏 #崭新的自我]大拓太阳神",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -72306,6 +72881,7 @@
     "fullName": "[毕生的奇迹]奇锐骏",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -72501,6 +73077,7 @@
     "fullName": "[与你共见的泡沫]曼城茶座",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -72701,6 +73278,7 @@
     "fullName": "[飞驰吧盛夏！]森林宝穴",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -72886,6 +73464,7 @@
     "fullName": "[Seaside Bloom]气槽",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -73076,6 +73655,7 @@
     "fullName": "[迫近黎明]佐岳五月",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -73271,6 +73851,7 @@
     "fullName": "[宏愿振翅]神鹰",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -73466,6 +74047,7 @@
     "fullName": "[Precious☆Moments]爱慕织姬",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -73651,6 +74233,7 @@
     "fullName": "[傲放于赌场的堇色兰]中山庆典",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -73836,6 +74419,7 @@
     "fullName": "[胸怀炽热斗志]菱亚马逊",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -74031,6 +74615,7 @@
     "fullName": "[福尔图娜的喝彩]谷野美酒",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -74226,6 +74811,7 @@
     "fullName": "[高昂地YO-HO!]跳舞城",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -74411,6 +74997,7 @@
     "fullName": "[Hello my clover]美妙姿势",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -74596,6 +75183,7 @@
     "fullName": "[乘风破浪]黄金船",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -74781,6 +75369,7 @@
     "fullName": "[天赐之笑]鹤丸刚志",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -74966,6 +75555,7 @@
     "fullName": "[吾之舞，巡回往复]圣王光环",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -75156,6 +75746,7 @@
     "fullName": "[哈哈，好开心，好开心！]春丽",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -75333,6 +75924,7 @@
     "fullName": "[打飞它吧！Desuwa！？]目白麦昆",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -75533,6 +76125,7 @@
     "fullName": "[大地与我们的合奏]万籁争鸣",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -75728,6 +76321,7 @@
     "fullName": "[在圣夜，为了改变]目白多伯",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -75923,6 +76517,7 @@
     "fullName": "[融化冬日的烈火]目白高峰",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -76113,6 +76708,7 @@
     "fullName": "[左挑右选，融入心意]目白赖恩",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -76293,6 +76889,7 @@
     "fullName": "[得意的胜利笑容]强击",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -76488,6 +77085,7 @@
     "fullName": "[血脉的初现]大鸣大放",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -76683,6 +77281,7 @@
     "fullName": "[百花之愿存于心间]里见光钻",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -76883,6 +77482,7 @@
     "fullName": "[今后也会！]留下印记的人们",
     "rarity": 3,
     "cardType": 6,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -77073,6 +77673,7 @@
     "fullName": "[大家一起唱]双涡轮",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -77263,6 +77864,7 @@
     "fullName": "[白鸟振翅归来]北港火山",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -77453,6 +78055,7 @@
     "fullName": "[小小的笑容，两份]胜利奖券",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -77643,6 +78246,7 @@
     "fullName": "[感谢感谢！樱花吹雪！！]樱花进王",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -77833,6 +78437,7 @@
     "fullName": "[Go・Fashionista！]北方飞翔",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -78023,6 +78628,7 @@
     "fullName": "[Balliamo?]贵妇人",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -78208,6 +78814,7 @@
     "fullName": "[唯吾，称霸。]黄金巨匠",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -78398,6 +79005,7 @@
     "fullName": "[共同描绘的光芒]都留岐凉花",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -78598,6 +79206,7 @@
     "fullName": "[二人的跳步・滑步]北部玄驹",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -78783,6 +79392,7 @@
     "fullName": "[激情的皮茨卡]大鸣大放",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 4,
     "cardValue": [
       {
         "filled": true,
@@ -78968,6 +79578,7 @@
     "fullName": "[同你共奏华丽旋律]万籁争鸣",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -79158,6 +79769,7 @@
     "fullName": "[珍藏的谢幕礼]强击",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -79348,6 +79960,7 @@
     "fullName": "[Over the Ocean]高尚骏逸",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -79533,6 +80146,7 @@
     "fullName": "[皇冠描绘的境界线]莱茵力量",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -79723,6 +80337,7 @@
     "fullName": "[白鸟的阿拉贝斯克]凯斯奇迹",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -79918,6 +80533,7 @@
     "fullName": "[浚风]也文摄辉",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -80113,6 +80729,7 @@
     "fullName": "[Burning!!]青竹回忆",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -80303,6 +80920,7 @@
     "fullName": "[致V.E.R.2285的你]新宇宙",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -80503,6 +81121,7 @@
     "fullName": "[Work・a・Miracle！]菱钻奇宝",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -80693,6 +81312,7 @@
     "fullName": "[大胆无畏的将士啊]莫名其妙",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -80883,6 +81503,7 @@
     "fullName": "[Take Them Down!]成田大进",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -81083,6 +81704,7 @@
     "fullName": "[明天的Ride・On]伏特加",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -81273,6 +81895,7 @@
     "fullName": "[开辟新时代的人]森林宝穴",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -81463,6 +82086,7 @@
     "fullName": "[闻着幸福的味道小睡]青云天空",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -81658,6 +82282,7 @@
     "fullName": "[绀碧的加冕仪式]极峰",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -81843,6 +82468,7 @@
     "fullName": "[六出花之梦]强击",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -82033,6 +82659,7 @@
     "fullName": "[谨制！特大梦幻胡萝卜！]秋川理事长",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -82233,6 +82860,7 @@
     "fullName": "[在朝霞下的草莓地里]西野花",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -82423,6 +83051,7 @@
     "fullName": "[随后拉开了帷幕]烈焰快驹",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -82618,6 +83247,7 @@
     "fullName": "[碧波间的幕后花絮]醒目飞鹰",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -82813,6 +83443,7 @@
     "fullName": "[Lucky☆Summertime]小林历奇",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -83013,6 +83644,7 @@
     "fullName": "[那个夏天的剪切线]奇锐骏",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -83203,6 +83835,7 @@
     "fullName": "[开幕☆喧闹GP！]东海帝王",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 5,
     "cardValue": [
       {
         "filled": true,
@@ -83385,6 +84018,7 @@
     "fullName": "[历史与美食一样不落]美妙姿势",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -83580,6 +84214,7 @@
     "fullName": "[Devilish Whispers]爱如往昔",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -83775,6 +84410,7 @@
     "fullName": "[将爱意献给我们的学园]迷人景致",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -83960,6 +84596,7 @@
     "fullName": "[仁爱的Mother Sea]西沙里奥",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -84150,6 +84787,7 @@
     "fullName": "[月下的Sunshine]大树快车",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -84350,6 +84988,7 @@
     "fullName": "[有烦恼吗？小马驹]富士奇石",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -84545,6 +85184,7 @@
     "fullName": "[Rewarding Job]吉兆",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -84735,6 +85375,7 @@
     "fullName": "[今天也要愉快地享用美食。]里见光钻",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -84925,6 +85566,7 @@
     "fullName": "[KNOCK 'EM DOWN!]希望之城",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -85120,6 +85762,7 @@
     "fullName": "[露出獠牙，演奏副歌]菱亚马逊",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -85310,6 +85953,7 @@
     "fullName": "[咆哮的靠弦]成田白仁",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -85505,6 +86149,7 @@
     "fullName": "[扮装强力三重奏]待兼福来",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -85690,6 +86335,7 @@
     "fullName": "[Cocoon]空中神宫",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -85885,6 +86531,7 @@
     "fullName": "[微风拂向绯红的你]大和赤骥",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -86085,6 +86732,7 @@
     "fullName": "[COOL⇔CRAZY/Buddy]吉兆",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -86275,6 +86923,7 @@
     "fullName": "[【通知】有新刊哦！]爱丽数码",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -86475,6 +87124,7 @@
     "fullName": "[不屈的狼嚎]名将怒涛",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -86670,6 +87320,7 @@
     "fullName": "[统御诸王称霸者]好歌剧",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -86855,6 +87506,7 @@
     "fullName": "[Blast Off!]防爆装束",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -87050,6 +87702,7 @@
     "fullName": "[云烟飞动]鲁道夫象征",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -87250,6 +87903,7 @@
     "fullName": "[致深闺少女]目白阿尔丹",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -87445,6 +88099,7 @@
     "fullName": "[回首见天花微笑]丸善斯基",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -87630,6 +88285,7 @@
     "fullName": "[起飞的维纳斯]采珠",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -87825,6 +88481,7 @@
     "fullName": "[Cutest in Ur ♡]真机伶",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -88020,6 +88677,7 @@
     "fullName": "[钢铁少女亦会微笑]生野狄杜斯",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -88220,6 +88878,7 @@
     "fullName": "[仅此一次，特别服务哦？]优秀素质",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -88405,6 +89064,7 @@
     "fullName": "[『最强是我！！』]森林宝穴",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -88590,6 +89250,7 @@
     "fullName": "[指引之光]传说的体现者",
     "rarity": 3,
     "cardType": 6,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -88785,6 +89446,7 @@
     "fullName": "[改变世界的目光]杏目",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -88975,6 +89637,7 @@
     "fullName": "[NEW TALES AWAIT]放声欢呼",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -89165,6 +89828,7 @@
     "fullName": "[春天，来临]目白光明",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -89360,6 +90024,7 @@
     "fullName": "[Ballroom Tempest]伏特加",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -89555,6 +90220,7 @@
     "fullName": "[诱入梦境]梦之旅",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -89750,6 +90416,7 @@
     "fullName": "[Operation: Escort]吉兆",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -89935,6 +90602,7 @@
     "fullName": "[无垢之白]谋勇兼备",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -90135,6 +90803,7 @@
     "fullName": "[相连的游行・音符♪]创升",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -90330,6 +90999,7 @@
     "fullName": "[Luz de ensueño]迷人景致",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -90525,6 +91195,7 @@
     "fullName": "[约定的glitter]希望之城",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -90715,6 +91386,7 @@
     "fullName": "[My Beloved Scenery]无声铃鹿",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -90910,6 +91582,7 @@
     "fullName": "[Unveiled Dream]莱茵力量",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -91105,6 +91778,7 @@
     "fullName": "[Blooming Buds]勇敢之心",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -91305,6 +91979,7 @@
     "fullName": "[终将渐深的若草]空中救世主",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -91500,6 +92175,7 @@
     "fullName": "[宛如白色闪电]玉藻十字",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -91690,6 +92366,7 @@
     "fullName": "[本能正在咆哮吗！？]塔可布莱恩",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -91885,6 +92562,7 @@
     "fullName": "[眼中满载斗志，胸中怀抱胜利的渴望]目白赖恩",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -92080,6 +92758,7 @@
     "fullName": "[绝对☆天才传说]房一潘多拉",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -92270,6 +92949,7 @@
     "fullName": "[微灰PARTY☆]目白麦昆",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -92465,6 +93145,7 @@
     "fullName": "[水面的主角]凯旋芭蕾",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -92665,6 +93346,7 @@
     "fullName": "[Tranquillo]大鸣大放",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -92855,6 +93537,7 @@
     "fullName": "[极品微笑发～射♪]强击",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -93045,6 +93728,7 @@
     "fullName": "[随性渡行流星]黄金旅程",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -93240,6 +93924,7 @@
     "fullName": "[冰结晶的静域]爱慕律动",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -93435,6 +94120,7 @@
     "fullName": "[在未来的前路]创世驹",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -93630,6 +94316,7 @@
     "fullName": "[金镇之光，是猫]金镇之光",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -93825,6 +94512,7 @@
     "fullName": "[今宵，为了我的君王]多旺达",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -94025,6 +94713,7 @@
     "fullName": "[因为今天很开心，]烈焰快驹",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 7,
     "cardValue": [
       {
         "filled": true,
@@ -94205,6 +94894,7 @@
     "fullName": "[Inseparable]第一红宝",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -94395,6 +95085,7 @@
     "fullName": "[从台上倾注魔法]富士奇石",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -94590,6 +95281,7 @@
     "fullName": "[Zirkus der Träume]荣进闪耀",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -94785,6 +95477,7 @@
     "fullName": "[All-Out Brilliance]东瀛佐敦",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -94975,6 +95668,7 @@
     "fullName": "[决意的花神]机伶金花",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -95170,6 +95864,7 @@
     "fullName": "[天才的乌托邦]东海帝王",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -95365,6 +96060,7 @@
     "fullName": "[悠哉，汤驹旅馆]保科健子",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -95560,6 +96256,7 @@
     "fullName": "[无机的斗志]美浦波旁",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -95755,6 +96452,7 @@
     "fullName": "[激录！爆走驯鹿事件]黄金船",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -95950,6 +96648,7 @@
     "fullName": "[温暖的诺埃尔]超常骏骥",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -96145,6 +96844,7 @@
     "fullName": "[沉溺于黄金之梦吧]黄金巨匠",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -96340,6 +97040,7 @@
     "fullName": "[衣锦还乡咯！]稻荷一",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -96535,6 +97236,7 @@
     "fullName": "[铭记于心，京之华]气槽",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -96730,6 +97432,7 @@
     "fullName": "[优雅，闪耀的旅途]美妙姿势",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 14,
     "cardValue": [
       {
         "filled": true,
@@ -96925,6 +97628,7 @@
     "fullName": "[拨动琴弦，风光无限]吹波糖",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -97115,6 +97819,7 @@
     "fullName": "[为了我的购物]圣王光环",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -97310,6 +98015,7 @@
     "fullName": "[吉兆招福巧克力来福]待兼福来",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -97505,6 +98211,7 @@
     "fullName": "[跨越星辰的讯息]新宇宙",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -97700,6 +98407,7 @@
     "fullName": "[抱紧紧，我的朋友]无声铃鹿",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -97890,6 +98598,7 @@
     "fullName": "[Innovator]青春永驻",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -98090,6 +98799,7 @@
     "fullName": "[American Dream]Casino Drive",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -98290,6 +99000,7 @@
     "fullName": "[Let's Go Together!]比萨胜驹",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -98475,6 +99186,7 @@
     "fullName": "[响彻吧，两人的凯歌]洛林军歌",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -98670,6 +99382,7 @@
     "fullName": "[直达白色的纯真]谋勇兼备",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -98865,6 +99578,7 @@
     "fullName": "[直达白色的觉悟]勇敢之心",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -99060,6 +99774,7 @@
     "fullName": "[繁花聚集成束]机伶金花",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -99250,6 +99965,7 @@
     "fullName": "[定焦捕捉中]真弓快车",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 14,
     "cardValue": [
       {
         "filled": true,
@@ -99445,6 +100161,7 @@
     "fullName": "[挑战一切的勇者]爱丽数码",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -99640,6 +100357,7 @@
     "fullName": "[刀光迸发Clash！]跳舞城",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 14,
     "cardValue": [
       {
         "filled": true,
@@ -99835,6 +100553,7 @@
     "fullName": "[无边际实验室]爱丽速子",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -100020,6 +100739,7 @@
     "fullName": "[载着热闹的未来奔驰吧！]樱花千代王",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -100215,6 +100935,7 @@
     "fullName": "[Smile·Ever After]放声欢呼",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -100410,6 +101131,7 @@
     "fullName": "[永恒的誓言，永恒的光辉]里见光钻",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -100605,6 +101327,7 @@
     "fullName": "[『要一直在一起哦——！』]防爆装束",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -100795,6 +101518,7 @@
     "fullName": "[其执念如怒涛般汹涌]名将怒涛",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -100990,6 +101714,7 @@
     "fullName": "[一杯怀旧之味]骏川手纲",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -101185,6 +101910,7 @@
     "fullName": "[双手满载，小仓之爱]优秀素质",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -101385,6 +102111,7 @@
     "fullName": "[卷头彩页之夏]神业",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -101580,6 +102307,7 @@
     "fullName": "[夏空惬意时光]杏目",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 11,
     "cardValue": [
       {
         "filled": true,
@@ -101775,6 +102503,7 @@
     "fullName": "[天才级的超带感SUMMER!!]房一潘多拉",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -101970,6 +102699,7 @@
     "fullName": "[大口咬下，化作笑颜]红色梦想",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 6,
     "cardValue": [
       {
         "filled": true,
@@ -102165,6 +102895,7 @@
     "fullName": "[宛若指引]乐透心",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -102360,6 +103091,7 @@
     "fullName": "[时而交织的海与空]千明代表",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 15,
     "cardValue": [
       {
         "filled": true,
@@ -102555,6 +103287,7 @@
     "fullName": "[无尽游戏]统治地位",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -102745,6 +103478,7 @@
     "fullName": "[我与你的交换♪]春乌菈菈",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 10,
     "cardValue": [
       {
         "filled": true,
@@ -102940,6 +103674,7 @@
     "fullName": "[坏坏小英雄，参上！]微光飞驹",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 12,
     "cardValue": [
       {
         "filled": true,
@@ -103135,6 +103870,7 @@
     "fullName": "[世界上最小的大爆炸]大森逊",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 9,
     "cardValue": [
       {
         "filled": true,
@@ -103325,6 +104061,7 @@
     "fullName": "[目的地是温暖之所在]待兼诗歌剧",
     "rarity": 3,
     "cardType": 0,
+    "skillCount": 14,
     "cardValue": [
       {
         "filled": true,
@@ -103520,6 +104257,7 @@
     "fullName": "[兜兜转转的特雷森好天气]米浴",
     "rarity": 3,
     "cardType": 3,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -103710,6 +104448,7 @@
     "fullName": "[晚宴]成田白仁",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 15,
     "cardValue": [
       {
         "filled": true,
@@ -103910,6 +104649,7 @@
     "fullName": "[冷凛的素瓷人偶]爱慕律动",
     "rarity": 3,
     "cardType": 4,
+    "skillCount": 13,
     "cardValue": [
       {
         "filled": true,
@@ -104110,6 +104850,7 @@
     "fullName": "[“最强”的眷属]大鸣大放",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 8,
     "cardValue": [
       {
         "filled": true,
@@ -104300,6 +105041,7 @@
     "fullName": "[Time of Departure]摩耶重炮",
     "rarity": 3,
     "cardType": 2,
+    "skillCount": 14,
     "cardValue": [
       {
         "filled": true,
@@ -104495,6 +105237,7 @@
     "fullName": "[何等吉庆祥瑞之祭典]吾妻",
     "rarity": 3,
     "cardType": 5,
+    "skillCount": 0,
     "cardValue": [
       {
         "filled": true,
@@ -104695,6 +105438,7 @@
     "fullName": "[驰骋夺胜映山红]莫名其妙",
     "rarity": 3,
     "cardType": 1,
+    "skillCount": 14,
     "cardValue": [
       {
         "filled": true,
@@ -104881,6 +105625,594 @@
       10,
       0,
       0
+    ]
+  },
+  "30325": {
+    "cardId": 30325,
+    "charaId": 1092,
+    "cardName": "[根]烈焰快驹",
+    "fullName": "[相连的笑颜，圣诞的记忆]烈焰快驹",
+    "rarity": 3,
+    "cardType": 3,
+    "skillCount": 13,
+    "cardValue": [
+      {
+        "filled": true,
+        "bonus": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          25
+        ],
+        "hintLevel": 5,
+        "youQing": 25,
+        "ganJing": 20,
+        "xunLian": 1,
+        "initialJiBan": 25,
+        "saiHou": 10,
+        "hintProbIncrease": 100,
+        "deYiLv": 50
+      },
+      {
+        "filled": true,
+        "bonus": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          0,
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          25
+        ],
+        "hintLevel": 5,
+        "youQing": 26,
+        "ganJing": 23,
+        "xunLian": 1,
+        "initialJiBan": 26,
+        "saiHou": 10,
+        "hintProbIncrease": 100,
+        "deYiLv": 57
+      },
+      {
+        "filled": true,
+        "bonus": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          0,
+          0,
+          0,
+          25,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          25
+        ],
+        "hintLevel": 5,
+        "youQing": 27,
+        "ganJing": 26,
+        "xunLian": 1,
+        "initialJiBan": 27,
+        "saiHou": 10,
+        "hintProbIncrease": 100,
+        "deYiLv": 65
+      },
+      {
+        "filled": true,
+        "bonus": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          0,
+          0,
+          0,
+          25,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          25
+        ],
+        "hintLevel": 5,
+        "youQing": 28,
+        "ganJing": 30,
+        "xunLian": 10,
+        "initialJiBan": 28,
+        "saiHou": 10,
+        "hintProbIncrease": 100,
+        "deYiLv": 72
+      },
+      {
+        "filled": true,
+        "bonus": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          0,
+          0,
+          0,
+          25,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          25
+        ],
+        "hintLevel": 5,
+        "youQing": 30,
+        "ganJing": 30,
+        "xunLian": 20,
+        "initialJiBan": 30,
+        "saiHou": 10,
+        "hintProbIncrease": 100,
+        "deYiLv": 80
+      }
+    ],
+    "uniqueEffectType": 1,
+    "uniqueEffectSummary": "羁绊>=80时スキルポイントボーナス(2)",
+    "uniqueEffectParam": [
+      101,
+      80,
+      30,
+      2,
+      0,
+      0
+    ]
+  },
+  "30326": {
+    "cardId": 30326,
+    "charaId": 1036,
+    "cardName": "[速]空中神宫",
+    "fullName": "[silent_night.log]空中神宫",
+    "rarity": 3,
+    "cardType": 0,
+    "skillCount": 13,
+    "cardValue": [
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "initialBonus": [
+          0,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "hintLevel": 3,
+        "youQing": 25,
+        "ganJing": 40,
+        "xunLian": 10,
+        "initialJiBan": 25,
+        "saiHou": 5,
+        "hintProbIncrease": 60,
+        "deYiLv": 10
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "initialBonus": [
+          0,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "hintLevel": 3,
+        "youQing": 27,
+        "ganJing": 42,
+        "xunLian": 12,
+        "initialJiBan": 26,
+        "saiHou": 6,
+        "hintProbIncrease": 70,
+        "deYiLv": 10
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "initialBonus": [
+          0,
+          0,
+          25,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          20
+        ],
+        "hintLevel": 4,
+        "youQing": 30,
+        "ganJing": 45,
+        "xunLian": 15,
+        "initialJiBan": 27,
+        "saiHou": 7,
+        "hintProbIncrease": 80,
+        "deYiLv": 10
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "initialBonus": [
+          0,
+          0,
+          25,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          20
+        ],
+        "hintLevel": 4,
+        "youQing": 32,
+        "ganJing": 47,
+        "xunLian": 17,
+        "initialJiBan": 28,
+        "saiHou": 8,
+        "hintProbIncrease": 90,
+        "deYiLv": 60
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "initialBonus": [
+          0,
+          0,
+          25,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          25
+        ],
+        "hintLevel": 5,
+        "youQing": 35,
+        "ganJing": 50,
+        "xunLian": 20,
+        "initialJiBan": 30,
+        "saiHou": 10,
+        "hintProbIncrease": 100,
+        "deYiLv": 120
+      }
+    ],
+    "uniqueEffectType": 1,
+    "uniqueEffectSummary": "羁绊>=80时xunLian(5)速度ボーナス(1)",
+    "uniqueEffectParam": [
+      101,
+      80,
+      8,
+      5,
+      3,
+      1
+    ]
+  },
+  "30327": {
+    "cardId": 30327,
+    "charaId": 1095,
+    "cardName": "[速]信念",
+    "fullName": "[温暖的身影并肩相伴]信念",
+    "rarity": 3,
+    "cardType": 0,
+    "skillCount": 8,
+    "cardValue": [
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "hintLevel": 3,
+        "youQing": 25,
+        "ganJing": 20,
+        "xunLian": 1,
+        "initialJiBan": 15,
+        "saiHou": 1,
+        "hintProbIncrease": 30,
+        "deYiLv": 35
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "hintLevel": 3,
+        "youQing": 26,
+        "ganJing": 20,
+        "xunLian": 5,
+        "initialJiBan": 16,
+        "saiHou": 2,
+        "hintProbIncrease": 33,
+        "deYiLv": 40
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "hintLevel": 3,
+        "youQing": 27,
+        "ganJing": 20,
+        "xunLian": 10,
+        "initialJiBan": 18,
+        "saiHou": 3,
+        "hintProbIncrease": 36,
+        "deYiLv": 45
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "hintLevel": 3,
+        "youQing": 28,
+        "ganJing": 20,
+        "xunLian": 10,
+        "initialJiBan": 20,
+        "saiHou": 5,
+        "hintProbIncrease": 40,
+        "deYiLv": 50
+      },
+      {
+        "filled": true,
+        "bonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "initialBonus": [
+          30,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hintBonus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "hintLevel": 3,
+        "youQing": 30,
+        "ganJing": 20,
+        "xunLian": 10,
+        "initialJiBan": 20,
+        "saiHou": 5,
+        "hintProbIncrease": 40,
+        "deYiLv": 50
+      }
+    ],
+    "uniqueEffectType": 1,
+    "uniqueEffectSummary": "羁绊>=80时速度ボーナス(1)パワーボーナス(1)",
+    "uniqueEffectParam": [
+      101,
+      80,
+      3,
+      1,
+      5,
+      1
     ]
   }
 }
