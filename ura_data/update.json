@@ -1,7 +1,7 @@
 {
   "protocol": 1,
-  "version": "2026-12-01 11:25:02",
-  "date": "2026-12-01 11:25:02",
+  "version": "2026-12-06 14:14:09.477905",
+  "date": "2026-12-06 14:14:09.477905",
   "files": [
     {
       "path": "events.br",
@@ -10,13 +10,13 @@
     },
     {
       "path": "events_female.br",
-      "size": 801152,
-      "sha256": "e4478f48767666679f38198e46ed301135b545a75e720637012ca790215c6732"
+      "size": 801407,
+      "sha256": "f14b1781890c1f6c79bae53f1bebb4646673fdb9d15af68dc2dff9ccce7fe905"
     },
     {
       "path": "events_male.br",
-      "size": 801269,
-      "sha256": "49d0bb189013a78d26acaa6e1d2f747d31dd6f96df9609b99c15eafe9d1e0a0d"
+      "size": 801907,
+      "sha256": "f6e05e4c685539c101492f44a8684229f99a5d1fdccbc2452821d743843a2d05"
     },
     {
       "path": "factor_ids.br",
@@ -45,13 +45,13 @@
     },
     {
       "path": "skill_champion_meeting.br",
-      "size": 211679,
-      "sha256": "89018c70baa9dc18ad4283effabf9640bc6376c387ee368037aeacadd4b125db"
+      "size": 291692,
+      "sha256": "c1933edabfb8d6f875c5eb84e7e8bb6df75201c3600ef5991cf89f75e2092a70"
     },
     {
       "path": "skill_course_factor.br",
-      "size": 21035,
-      "sha256": "78b0ba13ddbf06735254d5eed9da14dbd5f076a4d041db5ee37582fedd1fd617"
+      "size": 21163,
+      "sha256": "b6d495ddc23de19976745c47ddfa4f27ed8db8bc2524a0c223ba5bdea0914a88"
     },
     {
       "path": "skill_upgrade_speciality.br",

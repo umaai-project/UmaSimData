@@ -1,7 +1,7 @@
 {
   "protocol": 1,
-  "version": "2026-11-20 22:56:32.150590",
-  "date": "2026-11-20 22:56:32.150590",
+  "version": "2026-12-06 12:53:03.448872",
+  "date": "2026-12-06 12:53:03.448872",
   "files": [
     {
       "path": "Plugins/DMMPlugin.zip",
@@ -45,8 +45,8 @@
     },
     {
       "path": "Plugins/SendGameStatusPlugin.zip",
-      "size": 338994,
-      "sha256": "0d58662ed64d7a54fa7cc8e11fac8051ad67941d8800b4ab904a7b15ddcee4a2"
+      "size": 347456,
+      "sha256": "23231ba4b459b00367e470e82c4dd4eae9284d22532a74f316481bdf743f5cd0"
     },
     {
       "path": "Plugins/SkillEffectPlugin.zip",
@@ -55,8 +55,8 @@
     },
     {
       "path": "Plugins/SkillTipsResponseAnalyzer.zip",
-      "size": 22504482,
-      "sha256": "c95ab6b9e8c1443966ce9f7e790401860ee62c244c0a351cd5c4b14678a99cdf"
+      "size": 22491870,
+      "sha256": "d6e128e7bd3eb3873ec3a7b942a647b02d6762ca723be5a3cd250687790ec804"
     },
     {
       "path": "Plugins/TeamStadiumOpponentListResponseAnalyzer.zip",
@@ -71,7 +71,7 @@
     {
       "path": "version.json",
       "size": 74,
-      "sha256": "8aa2471227e9098580374b4a98642b6b29a9171af9a8f41459d51b8065305078"
+      "sha256": "042102253a6dfb14a280523261eb5c70d4be235d8093510310378b9b515f1755"
     }
   ]
 }

@@ -1,6 +1,6 @@
 [ura_data]
 name = "小黑板数据"
-date = "2026-12-01 11:25:02"
+date = "2026-12-06 14:14:09.477905"
 filelist = ["events.br", "events_female.br", "events_male.br", "factor_ids.br", "factor_effects.br", "names.br", "skill_data.br", "skill_planning.br", "skill_champion_meeting.br", "skill_course_factor.br", "skill_upgrade_speciality.br", "talent_skill_sets.br", "succession_relation.br", "wins_saddle.br"]
 install_path = "%uraroot%/"
 index = 3
@@ -8,15 +8,15 @@ sha1 = "8094c75a1e9b97078427634968616d3cbfd5b864"
 
 [ai_data]
 name = "AI数据"
-date = "2026-12-01 15:22:25.495043"
+date = "2026-12-03 11:25:35.192470"
 filelist = ["umaDB.json", "cardDB.json", "text_data_dict.json"]
 install_path = "gamedata"
 index = 2
-sha1 = "71b8c8584084a49b94c5257d1990acdfe204cf2b"
+sha1 = "87b638f985f00ab74dad767b626a6bffbdb20750"
 
 [ura_plugins]
 name = "小黑板插件"
-date = "2026-11-20 22:56:32.150590"
+date = "2026-12-06 12:53:03.448872"
 filelist = ["Plugins/DMMPlugin.zip", "Plugins/EventLoggerPlugin.zip", "Plugins/EventResponseAnalyzer.zip", "Plugins/FestaScenarioAnalyzer.zip", "Plugins/GamePacketCollector.zip", "Plugins/PioneerScenarioAnalyzer.zip", "Plugins/RaceAnalyzer.zip", "Plugins/RamenScenarioAnalyzer.zip", "Plugins/SendGameStatusPlugin.zip", "Plugins/SkillEffectPlugin.zip", "Plugins/SkillTipsResponseAnalyzer.zip", "Plugins/TeamStadiumOpponentListResponseAnalyzer.zip", "Plugins/WinSaddleAnalyzer.zip", "version.json"]
 glob = ["Plugins/*.zip"]
 version_file = "version.json"
