@@ -8,11 +8,11 @@ sha1 = "8094c75a1e9b97078427634968616d3cbfd5b864"
 
 [ai_data]
 name = "AI数据"
-date = "2026-12-03 11:25:35.192470"
+date = "2026-12-24 11:25:25.873969"
 filelist = ["umaDB.json", "cardDB.json", "text_data_dict.json"]
 install_path = "gamedata"
 index = 2
-sha1 = "87b638f985f00ab74dad767b626a6bffbdb20750"
+sha1 = "bcec354e3ce7c499090d770c3bdccc9cba454077"
 
 [ura_plugins]
 name = "小黑板插件"
